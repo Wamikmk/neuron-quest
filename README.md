@@ -66,3 +66,7 @@ vendor/             KaTeX and the fonts
 - [KaTeX](https://katex.org) 0.19.1, MIT license.
 - Fonts: Fraunces, IBM Plex Sans and JetBrains Mono, all under the SIL Open Font License.
 - Digits data: the UCI optdigits dataset, as shipped with scikit-learn.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The files in `vendor/` keep their own licenses, listed under Credits.
